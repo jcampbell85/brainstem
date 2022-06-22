@@ -1,0 +1,34 @@
+/*
+  Editor and Gutenberg Block Styles
+*/
+
+@import "variables";
+
+/* Bootstrap components */
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/mixins";
+
+/* vendors */
+
+
+/* components */
+
+
+@import "wordpress";
+
+.wp-block{
+  max-width: none;
+}
+
+.text-center{
+  text-align: center;
+}
+.text-right,
+.text-end{
+  text-align: right;
+}
+.text-left,
+.text-start{
+  text-align: left;
+}
