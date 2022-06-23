@@ -1,9 +1,9 @@
 /*!
-  Theme Name: The theme name
+  Theme Name: BrainStem
   Author: Childress Agency
   Author URI: https://childressagency.com
   Version: 1.0
-  Text Domain: cai
+  Text Domain: brainstem
 */
 
 /*!
@@ -21,6 +21,7 @@
 * bootstrap and vendor scss files
 *************************************/
 @import "includes/vendors/bootstrap";
+@import "includes/vendors/swiper-bundle.min";
 
 /*************************************
 * main scss file with global styles
@@ -37,3 +38,44 @@
 
 
 @import "wordpress";
+
+
+
+Futura PT Medium font-family: futura-pt,
+sans-serif;
+
+font-weight: 500;
+
+font-style: normal;
+
+
+Futura PT Book font-family: futura-pt,
+sans-serif;
+
+font-weight: 400;
+
+font-style: normal;
+
+
+Futura PT Book Oblique font-family: futura-pt,
+sans-serif;
+
+font-weight: 400;
+
+font-style: italic;
+
+
+Futura PT Light font-family: futura-pt,
+sans-serif;
+
+font-weight: 300;
+
+font-style: normal;
+
+
+Futura PT Bold font-family: futura-pt-bold,
+sans-serif;
+
+font-weight: 700;
+
+font-style: normal;
