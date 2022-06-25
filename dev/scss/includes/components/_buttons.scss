@@ -1,0 +1,38 @@
+.btn-main{
+  display: inline-block;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: $font-weight-bold;
+  color: #000;
+  background-color: $color-main;
+  border-radius: 16px;
+  padding: 15px 30px;
+
+  &:hover,
+  &:focus{
+    background-color: #000;
+    color: $color-main;
+    text-decoration: none;
+  }
+}
+
+.btn-play{
+  display: inline-block;
+  line-height: 1em;
+  border: 3px solid #fff;
+  border-radius: 16px;
+  background-color: rgba(0,0,0,.3);
+  padding: 12px 30px;
+
+  .play-icon{
+    height: 20px;
+    width: 20px;
+    fill: #fff;
+  }
+
+  &:hover,
+  &:focus{
+    text-decoration: none;
+    background-color: rgba(0,0,0,1);
+  }
+}

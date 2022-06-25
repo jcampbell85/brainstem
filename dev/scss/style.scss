@@ -98,9 +98,10 @@
 * scss partial files
 *************************************/
 /* components */
-
+@import "includes/components/buttons";
 
 /* sections */
 @import "includes/header";
+@import "includes/hero";
 
 @import "wordpress";

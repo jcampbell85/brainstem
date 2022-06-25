@@ -91,3 +91,18 @@ img.alignright{
     margin-top: -25px;
   }
 }
+
+.img-play-btn{
+  display: block;
+  position: relative;
+
+  .btn-play{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+  }
+}
+
+.text-shadow{
+  text-shadow: $text-shadow;
+}
