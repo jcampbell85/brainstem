@@ -1,0 +1,55 @@
+.footer-top{
+  background-color: #000;
+  color: #fff;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.footer-bottom{
+  background-color: #000;
+  color: #fff;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid $color-alt-2;
+  font-size: $font-size-small;
+
+  .nav{
+    margin-bottom: 20px;
+
+    li{
+      margin-right: 40px;
+    }
+
+    a{
+      color: #fff;
+    }
+  }
+
+  .social{
+    margin-bottom: 20px;
+  }
+
+  .copyright{
+    margin-bottom: 20px;
+
+    a{
+      color: #fff;
+    }
+  }
+}
+
+.footer-nav{
+  .nav-item{
+    .nav-link{
+      color: #fff;
+      font-size: $font-size-small;
+      text-align: center;
+
+      &:hover,
+      &:focus{
+        color: $color-main;
+        text-decoration: none;
+      }
+    }
+  }
+}

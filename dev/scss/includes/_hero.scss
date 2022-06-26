@@ -88,3 +88,14 @@
     }
   }
 }
+
+@include media-breakpoint-down(md){
+  .hero-content-box{
+    margin: 0;
+    padding: 15px;
+  }
+
+  .hero-content-box_caption{
+    padding: 15px 20px;
+  }
+}
