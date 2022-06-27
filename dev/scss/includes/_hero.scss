@@ -78,14 +78,21 @@
     text-align: left;
     padding: 15px 40px;
 
-    h2{
+    h2,
+    h3{
       text-shadow: $text-shadow;
       font-weight: $font-weight-bold;
     }
 
-    p{
-      font-weight: $font-weight-bold;
-    }
+    a{
+      color: #fff;
+      font-weight: $font-weight-medium;
+
+      &:hover,
+      &:focus{
+        color: #fff;
+      }
+    };
   }
 }
 
