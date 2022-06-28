@@ -23,6 +23,9 @@ get_header(); ?>
             echo '</div>';
           }
         echo '</div>';
+        echo '<div class="pagination">';
+          wp_pagenavi();
+        echo '</div>';
       }
       else{
         get_template_part('partials/content', 'none');

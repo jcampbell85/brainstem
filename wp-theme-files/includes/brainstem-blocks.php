@@ -58,5 +58,28 @@ function brainstem_register_blocks(){
       'align' => 'full',
       'render_template' => get_stylesheet_directory() . '/partials/blocks/placeholder-play-link.php'
     ));
+
+    acf_register_block_type(array(
+      'name' => 'rounded-card',
+      'title' => esc_html__('Rounded Card', 'brainstem'),
+      'description' => esc_html__('A card with background color and rounded corners.', 'brainstem'),
+      'category' => 'brainstem-custom-blocks',
+      'icon' => 'scrennoptions',
+      'align' => 'full',
+      'render_template' => get_stylesheet_directory() . '/partials/blocks/rounded-card.php',
+      'supports' => array(
+        'jsx' => true
+      )
+    ));
+
+    acf_register_block_type(array(
+      'name' => 'team',
+      'title' => esc_html__('Team', 'brainstem'),
+      'description' => esc_html__('Show a section of Team members', 'brainstem'),
+      'category' => 'brainstem-custom-blocks',
+      'icon' => 'screenoptions',
+      'align' => 'full',
+      'render_template' => get_stylesheet_directory() . '/partials/blocks/team.php'
+    ));
   }
 }

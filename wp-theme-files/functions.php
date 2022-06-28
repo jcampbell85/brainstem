@@ -13,6 +13,40 @@ function show_template() {
 //add_filter('acf/settings/show_admin', '__return_false');
 
 /**
+ * customize the color palette
+ */
+function brainstem_color_palette(){
+  $color_palette = array(
+    'color_main'  => '#A28C0B',
+    'color_alt_1' => '#223D62',
+    'color_alt_2' => '#f2f2f2',
+    'color_alt_3' => '#9D9D9D',
+    'color_alt_4' => '#707070',
+    'black'       => '#000000',
+    'white'       => '#ffffff'
+  );
+
+  return $color_palette;
+}
+
+/**
+ * customize the font sizes
+ */
+function brainstem_font_sizes(){
+  $font_sizes = array(
+    'XS'  => 16,
+    'S'   => 18,
+    'N'   => 20,
+    'M'   => 28,
+    'L'   => 40,
+    'XL'  => 54,
+    'XXL' => 60
+  );
+
+  return $font_sizes;
+}
+
+/**
  * Use cdn jquery instead of WordPress'
  */
 add_action('wp_enqueue_scripts', 'jquery_cdn');
@@ -110,66 +144,64 @@ function brainstem_setup(){
   add_editor_style('editor.css');
 
   /**
-   * Define editor font sizes
+   * Define editor font sizes for blocks
    */
+
+  $font_sizes = brainstem_font_sizes();
+
   add_theme_support(
     'editor-font-sizes',
     array(
       array(
         'name' => esc_html__('Extra small', 'brainstem'),
         'shortName' => esc_html_x('XS', 'Font size', 'brainstem'),
-        'size' => 16,
+        'size' => $font_sizes['XS'],
         'slug' => 'extra-small'
       ),
       array(
         'name' => esc_html__('Small', 'brainstem'),
         'shortName' => esc_html_x('S', 'Font size', 'brainstem'),
-        'size' => 18,
+        'size' => $font_sizes['S'],
         'slug' => 'small'
       ),
       array(
         'name' => esc_html__('Normal', 'brainstem'),
         'shortName' => esc_html_x('N', 'Font size', 'brainstem'),
-        'size' => 20,
+        'size' => $font_sizes['N'],
         'slug' => 'normal'
       ),
       array(
         'name' => esc_html__('Medium', 'brainstem'),
         'shortName' => esc_html_x('M', 'Font size', 'brainstem'),
-        'size' => 28,
+        'size' => $font_sizes['M'],
         'slug' => 'medium'
       ),
       array(
         'name' => esc_html__('Large', 'brainstem'),
         'shortName' => esc_html_x('L', 'Font size', 'brainstem'),
-        'size' => 40,
+        'size' => $font_sizes['L'],
         'slug' => 'large'
       ),
       array(
         'name' => esc_html__('Extra Large', 'brainstem'),
         'shortName' => esc_html_x('XL', 'Font size', 'brainstem'),
-        'size' => 54,
+        'size' => $font_sizes['XL'],
         'slug' => 'extra-large'
       ),
       array(
         'name' => esc_html__('Huge', 'brainstem'),
         'shortName' => esc_html_x('XXL', 'Font size', 'brainstem'),
-        'size' => 60,
+        'size' => $font_sizes['XXL'],
         'slug' => 'huge'
       )
     )
   );
 
   /**
-   * Define custom color palette
+   * Define custom color palette for blocks
    */
-  $color_main = '#A28C0B';
-  $color_alt_1 = '#223D62';
-  $color_alt_2 = '#f2f2f2';
-  $color_alt_3 = '#9D9D9D';
-  $color_alt_4 = '#707070';
-  $black = '#000000';
-  $white = '#ffffff';
+
+  $color_palette = brainstem_color_palette();
 
   add_theme_support(
     'editor-color-palette',
@@ -177,37 +209,37 @@ function brainstem_setup(){
       array(
         'name' => esc_html__('Color Main', 'brainstem'),
         'slug' => 'color-main',
-        'color' => $color_main
+        'color' => $color_palette['color_main']
       ),
       array(
         'name' => esc_html__('Color Alt 1', 'brainstem'),
         'slug' => 'color-alt-1',
-        'color' => $color_alt_1
+        'color' => $color_palette['color_alt_1']
       ),
       array(
         'name' => esc_html__('Color Alt 2', 'brainstem'),
         'slug' => 'color-alt-2',
-        'color' => $color_alt_2
+        'color' => $color_palette['color_alt_2']
       ),
       array(
         'name' => esc_html__('Color Alt 3', 'brainstem'),
         'slug' => 'color-alt-3',
-        'color' => $color_alt_3
+        'color' => $color_palette['color_alt_3']
       ),
       array(
         'name' => esc_html__('Color Alt 4', 'brainstem'),
         'slug' => 'color-alt-4',
-        'color' => $color_alt_4
+        'color' => $color_palette['color_alt_4']
       ),
       array(
         'name' => esc_html__('Black', 'brainstem'),
         'slug' => 'black',
-        'color' => $black
+        'color' => $color_palette['black']
       ),
       array(
         'name' => esc_html__('White', 'brainstem'),
         'slug' => 'white',
-        'color' => $white
+        'color' => $color_palette['black']
       )
     )
   );  
@@ -296,4 +328,21 @@ function brainstem_login_logo(){ ?>
       padding-bottom: 30px;
     }
   </style>
+<?php }
+
+add_action('acf/input/admin_footer', 'brainstem_acf_color_palette');
+function brainstem_acf_color_palette(){
+  $color_palette = brainstem_color_palette();
+  $acf_palette = array();
+  foreach($color_palette as $key => $value){
+    $acf_palette[] = $value;
+  } ?>
+
+  <script>
+    (function($){
+      acf.add_filter('color_picker_args', function(args, field){
+        args.palettes = <?php echo wp_json_encode($acf_palette); ?>
+      });
+    })(jQuery);
+  </script>
 <?php }
