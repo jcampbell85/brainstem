@@ -23,9 +23,12 @@ get_header(); ?>
             echo '</div>';
           }
         echo '</div>';
-        echo '<div class="pagination">';
-          wp_pagenavi();
-        echo '</div>';
+
+        if(function_exists('wp_pagenavi')){
+          echo '<div class="pager">';
+            wp_pagenavi();
+          echo '</div>';
+        }
       }
       else{
         get_template_part('partials/content', 'none');

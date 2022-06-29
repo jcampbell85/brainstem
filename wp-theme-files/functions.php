@@ -310,6 +310,11 @@ add_action('acf/init', 'brainstem_register_blocks');
 add_action('acf/init', 'brainstem_acf_options_pages');
 
 /**
+ * register shortcode
+ */
+add_action('init', 'brainstem_register_shortcode');
+
+/**
  * Custom login logo
  */
 add_action('login_enqueue_scripts', 'brainstem_login_logo');

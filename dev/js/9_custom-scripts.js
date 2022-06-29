@@ -40,5 +40,9 @@ jQuery(function($){
     modal.find('#player-modal_name').text('');
     modal.find('#player-modal_title').text('');
     modal.find('#player-modal_bio').html('');
-  });  
+  });
+  
+  $('.category-link-select').on('change', function(){
+    window.location.href = $(this).val();
+  });
 });

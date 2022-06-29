@@ -64,7 +64,7 @@ function brainstem_register_blocks(){
       'title' => esc_html__('Rounded Card', 'brainstem'),
       'description' => esc_html__('A card with background color and rounded corners.', 'brainstem'),
       'category' => 'brainstem-custom-blocks',
-      'icon' => 'scrennoptions',
+      'icon' => 'screenoptions',
       'align' => 'full',
       'render_template' => get_stylesheet_directory() . '/partials/blocks/rounded-card.php',
       'supports' => array(
@@ -80,6 +80,29 @@ function brainstem_register_blocks(){
       'icon' => 'screenoptions',
       'align' => 'full',
       'render_template' => get_stylesheet_directory() . '/partials/blocks/team.php'
+    ));
+
+    acf_register_block_type(array(
+      'name' => 'icon-content',
+      'title' => esc_html__('Icon Content', 'brainstem'),
+      'description' => esc_html__('Create a block with and icon on the left and content on the right', 'brainstem'),
+      'category' => 'brainstem-custom-blocks',
+      'icon' => 'screenoptions',
+      'align' => 'full',
+      'render_template' => get_stylesheet_directory() . '/partials/blocks/icon-content.php',
+      'supports' => array(
+        'jsx' => true
+      )
+    ));
+
+    acf_register_block_type(array(
+      'name' => 'video-category-archive',
+      'title' => esc_html__('Video Category Archive' ,'brainstem'),
+      'description' => esc_html__('Show an archive of videos filtered by category', 'brainstem'),
+      'category' => 'brainstem-custom-blocks',
+      'icon' => 'screenoptions',
+      'align' => 'full',
+      'render_template' => get_stylesheet_directory() . '/partials/blocks/video-category-archive.php'
     ));
   }
 }
