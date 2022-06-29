@@ -28,9 +28,16 @@
           <?php endif; ?>
         </a>
 
-        <div class="input-group d-none d-lg-flex mx-4 navbar-search">
-          <?php get_search_form(); ?>
-        </div>
+        <form id="search-form" action="<?php echo esc_url(home_url()); ?>" method="get">
+          <div class="input-group d-none d-lg-flex mx-4 navbar-search">
+            <input type="text" name="s" class="form-control pe-5" placeholder="<?php echo esc_html__('Search...', 'brainstem'); ?>" />
+            <span class="input-group-text">
+              <svg class="search-icon">
+                <use xlink:href="#icon-search" />
+              </svg>
+            </span>
+          </div>
+        </form>
 
         <?php if(have_rows('header_family_links', 'option')): ?>
           <div class="family-links d-none d-lg-flex">
@@ -62,9 +69,16 @@
     <nav class="navbar navbar-expand-lg header-bottom py-0">
       <div class="container-fluid">
         <div id="header-nav" class="collapse navbar-collapse justify-content-lg-center py-4 py-lg-0">
-          <div class="input-group d-flex d-lg-none navbar-search">
-            <?php get_search_form(); ?>
-          </div>
+          <form id="search-form" action="<?php echo esc_url(home_url()); ?>" method="get">
+            <div class="input-group d-flex d-lg-none navbar-search">
+              <input type="text" name="s" class="form-control pe-5" placeholder="<?php echo esc_html__('Search...', 'brainstem'); ?>" />
+              <span class="input-group-text">
+                <svg class="search-icon">
+                  <use xlink:href="#icon-search" />
+                </svg>
+              </span>
+            </div>
+          </form>
 
           <?php
             $header_nav_args = array(
