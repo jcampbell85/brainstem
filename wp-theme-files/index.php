@@ -16,7 +16,7 @@
               echo '<h3>' . esc_html(get_the_title()) . '</h3>';
               the_excerpt();
               echo '<a href="' . esc_url(get_permalink()) . '" class="read-more">' . esc_html__('Read More...', 'brainstem') . '</a>';
-            echo '</div>'
+            echo '</div>';
           }
         echo '</div>';
       }
