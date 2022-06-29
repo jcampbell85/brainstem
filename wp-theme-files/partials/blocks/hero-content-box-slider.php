@@ -17,6 +17,12 @@
                           the_sub_field('video_iframe');
                           break;
 
+                        case 'embed_link':
+                          echo '<div class="ratio ratio-16x9">';
+                            the_sub_field('video_embed_link');
+                          echo '</div>';
+                          break;
+
                         case 'placeholder_play_link':
                           $args = array();
                           $image = get_sub_field('placeholder_image');
@@ -54,6 +60,12 @@
                           the_sub_field('video_iframe');
                           break;
 
+                        case 'embed_link':
+                          echo '<div class="ratio ratio-16x9">';
+                            the_sub_field('video_embed_link');
+                          echo '</div>';
+                          break;
+                          
                         case 'placeholder_play_link':
                           $args = array();
                           $image = get_sub_field('placeholder_image');

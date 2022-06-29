@@ -14,7 +14,7 @@ function brainstem_create_post_types(){
     'show_in_rest' => true,
     'supports' => array(
       'title',
-      'editor',
+      //'editor',
       'custom-fields',
       'revisions',
       'thumbnail'

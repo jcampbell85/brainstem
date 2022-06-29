@@ -1,7 +1,7 @@
 <?php
 $args = array();
-$image = get_sub_field('placeholder_image');
-$link = get_sub_field('placeholder_link');
+$image = get_field('placeholder_image');
+$link = get_field('placeholder_link');
 
 $args['image_url'] = $image['url'];
 $args['image_alt'] = $image['alt'];

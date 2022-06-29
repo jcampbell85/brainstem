@@ -263,6 +263,7 @@ require_once dirname(__FILE__) . '/includes/brainstem-fallback-menus.php';
 require_once dirname(__FILE__) . '/includes/brainstem-custom-post-types.php';
 require_once dirname(__FILE__) . '/includes/brainstem-blocks.php';
 require_once dirname(__FILE__) . '/includes/brainstem-options-pages.php';
+require_once dirname(__FILE__) . '/includes/brainstem-shortcodes.php';
 
 add_action('init', 'brainstem_create_post_types');
 
