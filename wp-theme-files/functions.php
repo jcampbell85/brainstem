@@ -239,7 +239,7 @@ function brainstem_setup(){
       array(
         'name' => esc_html__('White', 'brainstem'),
         'slug' => 'white',
-        'color' => $color_palette['black']
+        'color' => $color_palette['white']
       )
     )
   );  
