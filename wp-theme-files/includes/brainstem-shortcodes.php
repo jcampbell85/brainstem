@@ -21,7 +21,7 @@ function brainstem_videos_shortcode($atts = array()){
     'post_type' => 'video',
     'post_status' => 'publish',
     'paged' => $paged,
-    'posts_per_page' => $options['post_per_page'],
+    'posts_per_page' => $options['posts_per_page'],
   );
 
   if($options['category'] !== 'all'){
