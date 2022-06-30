@@ -15,7 +15,7 @@
           the_field('video_embed_link', $video_id);
         echo '</div>';
         echo '<h3>' . esc_html(get_the_title($video_id)) . '</h3>';
-        echo '<span class="video-length">' . esc_html(get_field('video-length', $video_id)) . '</span>';
+        echo '<span class="video-length">' . esc_html(get_field('video_length', $video_id)) . '</span>';
         break;
 
       case 'video_link':
