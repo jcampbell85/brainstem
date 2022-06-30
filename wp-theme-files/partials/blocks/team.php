@@ -6,7 +6,7 @@
         $player_nickname = get_sub_field('team_member_nickname');
         $player_title = get_sub_field('team_member_title');
         $player_bio = get_sub_field('team_member_bio');
-        $player_image = get_sub_field('team_member_image')
+        $player_image = get_sub_field('team_member_image');
 
         if(!$player_image){
           $player_image = get_field('default_team_member_image', 'option');
