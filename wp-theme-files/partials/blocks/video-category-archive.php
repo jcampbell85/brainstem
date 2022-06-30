@@ -65,21 +65,21 @@ if($video_cats): ?>
         <li class="breadcrumb-item">
           <a href="<?php echo esc_url(add_query_arg('vfilter', 'all')); ?>">Videos</a>
         </li>
-      <?php endif; ?>
 
-      <?php if($vfilter == 'featured'): ?>
-        <li class="breadcrumb-item" aria-current="page"><?php echo esc_html__('Featured', 'brainstem'); ?></li>
-      <?php elseif($vfilter == 'latest'): ?>
-        <li class="breadcrumb-item" aria-current="page"><?php echo esc_html__('Latest', 'brainstem'); ?></li>
-      <?php else: ?>
-        <?php $vid_cat = get_term_by('slug', $vfilter, 'video_category'); ?>
-        <li class="breadcrumb-item" aria-current="page"><?php echo esc_html($vid_cat->name); ?></li>
+        <?php if($vfilter == 'featured'): ?>
+          <li class="breadcrumb-item active" aria-current="page"><?php echo esc_html__('Featured', 'brainstem'); ?></li>
+        <?php elseif($vfilter == 'latest'): ?>
+          <li class="breadcrumb-item active" aria-current="page"><?php echo esc_html__('Latest', 'brainstem'); ?></li>
+        <?php else: ?>
+          <?php $vid_cat = get_term_by('slug', $vfilter, 'video_category'); ?>
+          <li class="breadcrumb-item active" aria-current="page"><?php echo esc_html($vid_cat->name); ?></li>
+        <?php endif; ?>
       <?php endif; ?>
     </ol>
   </nav>
 
   <?php
-    $page = get_query_var('paged') ? get_query_var('paged'): 1;
+    $paged = get_query_var('paged') ? get_query_var('paged'): 1;
 
     $video_args = array(
       'post_type' => 'video',
