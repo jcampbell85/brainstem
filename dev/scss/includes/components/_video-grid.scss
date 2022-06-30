@@ -40,3 +40,23 @@
     }
   }
 }
+
+.video-breadcrumb{
+  margin-top: 40px;
+  font-size: $font-size-medium;
+
+  .breadcrumb-item{
+    a{
+      color: #000;
+    }
+
+    &.active{
+      color: $color-main;
+      font-weight: $font-weight-bold;
+    }
+
+    &+.breadcrumb-item:before{
+      content: var(--bs-breadcrumb-divider, '>');
+    }
+  }
+}
