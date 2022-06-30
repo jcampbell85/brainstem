@@ -1,0 +1,62 @@
+.video-grid{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.video-grid_card{
+  position: relative;
+  width: 375px;
+  margin: 25px;
+
+  img,
+  .ratio{
+    box-shadow: $box-shadow;
+    margin-bottom: 15px;
+  }
+
+  h3{
+    margin-bottom: 0;
+  }
+
+  a{
+    color: #000;
+    font-weight: $font-weight-normal;
+  }
+
+  .video-length{
+    font-weight: $font-weight-bold;
+    color: $color-alt-3;
+  }
+
+  &:hover{
+    h3{
+      color: #000;
+      text-decoration: underline;
+    }
+
+    span{
+      text-decoration: none;
+    }
+  }
+}
+
+.video-breadcrumb{
+  margin-top: 40px;
+  font-size: $font-size-medium;
+
+  .breadcrumb-item{
+    a{
+      color: #000;
+    }
+
+    &.active{
+      color: $color-main;
+      font-weight: $font-weight-bold;
+    }
+
+    &+.breadcrumb-item:before{
+      content: var(--bs-breadcrumb-divider, '>');
+    }
+  }
+}

@@ -1,0 +1,133 @@
+#hero{
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  padding-top: 60px;
+  padding-bottom: 40px;
+  text-align: center;
+  color: #fff;
+
+  &:after{
+    content: "";
+    position: absolute;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0,28,52,0.11);
+    background: -moz-radial-gradient(center, ellipse cover, rgba(0,28,52,0.11) 0%, rgba(0,19,60,0.5) 100%);
+    background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(0,28,52,0.11)), color-stop(100%, rgba(0,19,60,0.5)));
+    background: -webkit-radial-gradient(center, ellipse cover, rgba(0,28,52,0.11) 0%, rgba(0,19,60,0.5) 100%);
+    background: -o-radial-gradient(center, ellipse cover, rgba(0,28,52,0.11) 0%, rgba(0,19,60,0.5) 100%);
+    background: -ms-radial-gradient(center, ellipse cover, rgba(0,28,52,0.11) 0%, rgba(0,19,60,0.5) 100%);
+    background: radial-gradient(ellipse at center, rgba(0,28,52,0.11) 0%, rgba(0,19,60,0.5) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#001c34', endColorstr='#00133c', GradientType=1 );
+  }
+
+  &>*{
+    position: relative;
+    z-index: 5;
+  }
+  
+  h1{
+    font-weight: $font-weight-bold;
+    text-shadow: $text-shadow
+  }
+  p{
+    font-weight: $font-weight-medium;
+  }
+}
+
+.hero-slider{
+  position: relative;
+  z-index: 5;
+
+  &.swiper{
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next{
+    &:after{
+      content: "";
+    }
+  }
+
+  .slider-arrow{
+    fill: #fff;
+  }
+}
+
+.hero-content-box{
+  margin: 20px;
+  padding: 40px;
+  border: 1px solid #fff;
+  background-color: rgba(0,0,0,.5);
+  backdrop-filter: blur(5px);
+  border-radius: 25px;
+
+  &_caption{
+    text-align: left;
+    padding: 15px 40px;
+
+    h2,
+    h3{
+      text-shadow: $text-shadow;
+      font-weight: $font-weight-bold;
+    }
+
+    a{
+      color: #fff;
+      font-weight: $font-weight-medium;
+
+      &:hover,
+      &:focus{
+        color: #fff;
+      }
+    };
+  }
+
+  #form_submitvideos{
+    text-align: left;
+
+    .frm_dropzone{
+      &.frm_single_upload{
+        max-width:none;
+        color: #fff;
+        background-color: transparent;
+      }
+
+      .dz-message{
+        background-color: rgba(143,166,179,.48);
+      }
+    }
+
+    .form-group{
+      margin-bottom: 15px;
+    }
+
+    .form-control{
+      border: 1px solid #000;
+      background-color: rgba(143,166,179,.48);
+      color: #fff;
+    }
+
+    ::placeholder{
+      color:#fff;
+    }
+  }
+}
+
+@include media-breakpoint-down(md){
+  .hero-content-box{
+    margin: 0;
+    padding: 15px;
+  }
+
+  .hero-content-box_caption{
+    padding: 15px 20px;
+  }
+}

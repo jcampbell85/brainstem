@@ -1,0 +1,38 @@
+.category-link-cloud{
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  .btn-cat{
+    margin: 8px;
+
+    &.btn-main{
+      background-color: $color-alt-2;
+      font-weight: $font-weight-medium;
+      text-transform: none;
+
+      &.active,
+      &:hover,
+      &:focus{
+        background-color: $color-main;
+        color: #000;
+      }
+    }
+  }
+}
+
+.category-link-select{
+  display: block;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+@include media-breakpoint-up(md){
+  .category-link-cloud{
+    display: flex;
+  }
+
+  .category-link-select{
+    display: none;
+  }
+}

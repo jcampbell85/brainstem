@@ -1,9 +1,9 @@
 /*!
-  Theme Name: The theme name
+  Theme Name: BrainStem
   Author: Childress Agency
   Author URI: https://childressagency.com
   Version: 1.0
-  Text Domain: cai
+  Text Domain: brainstem
 */
 
 /*!
@@ -15,12 +15,14 @@
 * custom variables and bootstrap
 * variable overrides
 *************************************/
+@import "fonts";
 @import "variables";
 
 /*************************************
 * bootstrap and vendor scss files
 *************************************/
 @import "includes/vendors/bootstrap";
+@import "includes/vendors/swiper-bundle.min";
 
 /*************************************
 * main scss file with global styles
@@ -31,9 +33,18 @@
 * scss partial files
 *************************************/
 /* components */
-
+@import "includes/components/buttons";
+@import "includes/components/hero";
+@import "includes/components/video-grid";
+@import "includes/components/social";
+@import "includes/components/team";
+@import "includes/components/rounded-card";
+@import "includes/components/cat-link-cloud";
+@import "includes/components/icon-content";
+@import "includes/components/image-gallery";
 
 /* sections */
-
+@import "includes/header";
+@import "includes/footer";
 
 @import "wordpress";

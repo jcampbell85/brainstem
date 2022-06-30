@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="79" viewBox="0 0 133 79">
+  <g id="btn-play" transform="translate(-332 -537)">
+    <g id="Rectangle_47" data-name="Rectangle 47" transform="translate(332 537)" fill="rgba(0,0,0,0.5)" stroke="#fff" stroke-width="3">
+      <rect width="133" height="79" rx="25" stroke="none"/>
+      <rect x="1.5" y="1.5" width="130" height="76" rx="23.5" fill="none"/>
+    </g>
+    <path id="Path_278" data-name="Path 278" d="M133.144,140.159V109.336l26.692,15.412Z" transform="translate(256.066 451.794)" fill="#fff"/>
+  </g>
+</svg>
