@@ -104,5 +104,15 @@ function brainstem_register_blocks(){
       'align' => 'full',
       'render_template' => get_stylesheet_directory() . '/partials/blocks/video-category-archive.php'
     ));
+
+    acf_register_block_type(array(
+      'name' => 'image-gallery',
+      'title' => esc_html__('Image Gallery', 'brainstem'),
+      'description' => esc_html__('show a gallery of images', 'brainstem'),
+      'category' => 'brainstem-custom-blocks',
+      'icon' => 'screenoptions',
+      'align' => 'full',
+      'render_template' => get_stylesheet_directory() . '/partials/blocks/image-gallery.php'
+    ));
   }
 }
