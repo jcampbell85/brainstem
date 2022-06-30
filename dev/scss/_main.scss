@@ -108,4 +108,12 @@ img.alignright{
 }
 .box-shadow{
   box-shadow: $box-shadow;
+
+  &.wp-block-image{
+    box-shadow: none;
+
+    img{
+      box-shadow: $box-shadow;
+    }
+  }
 }
