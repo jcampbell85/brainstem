@@ -5,7 +5,7 @@
 jQuery(function($){
   const heroSlider = new Swiper('.hero-slider.swiper', {
     loop: true,
-    autoplay: false,
+    autoplay: true,
     slidesPerView: 1,
     spaceBetween: 40,
     navigation: {
