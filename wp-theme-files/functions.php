@@ -348,6 +348,8 @@ function brainstem_acf_color_palette(){
     (function($){
       acf.add_filter('color_picker_args', function(args, field){
         args.palettes = <?php echo wp_json_encode($acf_palette); ?>
+
+        return args;
       });
     })(jQuery);
   </script>
