@@ -89,6 +89,36 @@
       }
     };
   }
+
+  #form_submitvideos{
+    text-align: left;
+
+    .frm_dropzone{
+      &.frm_single_upload{
+        max-width:none;
+        color: #fff;
+        background-color: transparent;
+      }
+
+      .dz-message{
+        background-color: rgba(143,166,179,.48);
+      }
+    }
+
+    .form-group{
+      margin-bottom: 15px;
+    }
+
+    .form-control{
+      border: 1px solid #000;
+      background-color: rgba(143,166,179,.48);
+      color: #fff;
+    }
+
+    ::placeholder{
+      color:#fff;
+    }
+  }
 }
 
 @include media-breakpoint-down(md){
