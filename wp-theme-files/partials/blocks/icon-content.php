@@ -1,4 +1,10 @@
-<div class="icon-content d-flex py-4">
+<?php
+  $class = 'icon-content d-flex py-4';
+  if(!empty($block['className'])){
+    $class .= ' ' . $block['className'];
+  }
+?>
+<div class="<?php echo esc_attr($class); ?>">
   <div class="flex-shrink-0 pt-1">
     <?php
       $icon = get_field('icon');
