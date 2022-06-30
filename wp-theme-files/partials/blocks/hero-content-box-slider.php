@@ -14,7 +14,9 @@
 
                       switch($style){
                         case 'iframe':
-                          the_sub_field('video_iframe');
+                          echo '<div class="ratio ratio-16x9">';
+                            the_sub_field('video_iframe');
+                          echo '</div>';
                           break;
 
                         case 'embed_link':
@@ -57,7 +59,9 @@
 
                       switch($style){
                         case 'iframe':
-                          the_sub_field('video_iframe');
+                          echo '<div class="ratio ratio-16x9">';
+                            the_sub_field('video_iframe');
+                          echo '</div>';
                           break;
 
                         case 'embed_link':
