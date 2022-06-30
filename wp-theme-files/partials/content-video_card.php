@@ -3,8 +3,10 @@
     $card_style = get_field('choose_card_style');
 
     switch($card_style){
-      case 'iframe': 
-        the_field('video_iframe');
+      case 'iframe':
+        echo '<div class="ratio ratio-16x9">';
+          the_field('video_iframe');
+        echo '</div>';
         break;
 
       case 'embed_link':
