@@ -43,6 +43,13 @@
                             the_sub_field('wysiwyg_content');
                           echo '</div>';
                           break;
+
+                        case 'self_hosted':
+                          $video_url = get_sub_field('video_url');
+                          echo '<div class="ratio ratio-16x9">';
+                            echo '<video controls><source src="' . esc_url($video_url) . '" type="video/mp4"></video>';
+                          echo '</div>';
+                          break;
                         
                         default:
                       }
@@ -86,6 +93,13 @@
                         case 'wysiwyg':
                           echo '<div class="hero-content-box_caption">';
                             the_sub_field('wysiwyg_content');
+                          echo '</div>';
+                          break;
+
+                        case 'self_hosted':
+                          $video_url = get_sub_field('video_url');
+                          echo '<div class="ratio ratio-16x9">';
+                            echo '<video controls><source src="' . esc_url($video_url) . '" type="video/mp4"></video>';
                           echo '</div>';
                           break;
 
